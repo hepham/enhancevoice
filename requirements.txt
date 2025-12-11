@@ -1,0 +1,16 @@
+# VoiceFixer - Speech restoration (denoise + upsample to 44.1kHz)
+voicefixer
+
+# Alternative: VoiceFixer 2 (newer, may have better results)
+# pip install voicefixer2
+
+# Alternative: Resemble Enhance
+# pip install resemble-enhance
+
+# Common dependencies
+torch
+torchaudio
+numpy
+scipy
+librosa
+soundfile
